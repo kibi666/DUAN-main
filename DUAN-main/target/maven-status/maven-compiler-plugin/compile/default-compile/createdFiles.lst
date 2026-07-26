@@ -1,0 +1,8 @@
+duan\NewsWebApplication.class
+duan\controller\ArticleController.class
+duan\repository\UserRepository.class
+duan\model\Article.class
+duan\model\User.class
+duan\controller\AuthController.class
+duan\config\DataLoader.class
+duan\repository\ArticleRepository.class

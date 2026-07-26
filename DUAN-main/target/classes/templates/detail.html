@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${article.title}">Chi tiết tin</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="container mt-5 mb-5" style="max-width: 800px;">
+        <a href="/" class="btn btn-outline-secondary mb-3"><- Quay lại</a>
+        <div class="card shadow-sm p-4">
+            <h1 th:text="${article.title}" class="mb-3"></h1>
+            <div class="text-muted mb-3 small">
+                Đăng bởi <b th:text="${article.author}"></b> vào <span th:text="${#temporals.format(article.publishedDate, 'dd-MM-yyyy HH:mm')}"></span>
+            </div>
+            <img th:src="${article.imageUrl}" class="img-fluid rounded mb-4" alt="Hình ảnh">
+            <div class="lead fw-bold mb-3" th:text="${article.summary}"></div>
+            <p style="white-space: pre-line;" th:text="${article.content}"></p>
+        </div>
+    </div>
+</body>
+</html>
